@@ -21,7 +21,7 @@
 </a>
 
 <p>
-<a href="https://www.linkedin.com/in/aditya-vishwakarma-9a564b381/">
+<a href="www.linkedin.com/in/adityavish2005">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
 </a>
 <a href="https://www.instagram.com/adotia08/">
